@@ -2,7 +2,7 @@
   "actuel": {
     "PCQ": {
       "premiere": "2026-11-09T09:11+01:00",
-      "nom": "PIMCO California Municipal Inco"
+      "nom": "PCQ"
     },
     "AXTI": {
       "premiere": "2026-11-12T16:40+01:00",
@@ -16,44 +16,32 @@
       "premiere": "2026-11-27T18:03+01:00",
       "nom": "DoubleVerify Holdings, Inc."
     },
-    "IAM": {
-      "premiere": "2026-11-30T20:48+01:00",
-      "nom": "Iambic Therapeutics, Inc."
+    "IQ": {
+      "premiere": "2026-12-02T08:05+01:00",
+      "nom": "iQIYI, Inc."
     },
-    "TRXB": {
-      "premiere": "2026-11-30T20:48+01:00",
-      "nom": "TRex Bio, Inc."
+    "LVWR": {
+      "premiere": "2026-12-02T08:05+01:00",
+      "nom": "LiveWire Group, Inc."
     },
-    "XRN": {
-      "premiere": "2026-11-30T20:48+01:00",
-      "nom": "Chiron Real Estate Inc."
+    "AIFU": {
+      "premiere": "2026-12-02T08:05+01:00",
+      "nom": "AIFU Inc."
     },
-    "CTRI": {
-      "premiere": "2026-12-01T10:08+01:00",
-      "nom": "Centuri Holdings, Inc."
+    "FWRD": {
+      "premiere": "2026-12-02T08:05+01:00",
+      "nom": "Forward Air Corporation"
+    },
+    "EROC": {
+      "premiere": "2026-12-02T08:05+01:00",
+      "nom": "ERock, Inc."
+    },
+    "MYN": {
+      "premiere": "2026-12-02T08:05+01:00",
+      "nom": "Blackrock MuniYield New York Qu"
     }
   },
   "sorties": [
-    {
-      "symbole": "OTLY",
-      "date": "24/11/2026",
-      "nom": "Oatly Group AB"
-    },
-    {
-      "symbole": "BAK",
-      "date": "24/11/2026",
-      "nom": "Braskem SA"
-    },
-    {
-      "symbole": "KNOP",
-      "date": "24/11/2026",
-      "nom": "KNOT Offshore Partners LP"
-    },
-    {
-      "symbole": "IQ",
-      "date": "24/11/2026",
-      "nom": "iQIYI, Inc."
-    },
     {
       "symbole": "IMOS",
       "date": "24/11/2026",
@@ -183,6 +171,26 @@
       "symbole": "ETRA",
       "date": "01/12/2026",
       "nom": "Electra Therapeutics, Inc."
+    },
+    {
+      "symbole": "IAM",
+      "date": "02/12/2026",
+      "nom": "Iambic Therapeutics, Inc."
+    },
+    {
+      "symbole": "TRXB",
+      "date": "02/12/2026",
+      "nom": "TRex Bio, Inc."
+    },
+    {
+      "symbole": "XRN",
+      "date": "02/12/2026",
+      "nom": "Chiron Real Estate Inc."
+    },
+    {
+      "symbole": "CTRI",
+      "date": "02/12/2026",
+      "nom": "Centuri Holdings, Inc."
     }
   ]
 }
