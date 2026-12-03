@@ -16,52 +16,32 @@
       "premiere": "2026-11-27T18:03+01:00",
       "nom": "DoubleVerify Holdings, Inc."
     },
-    "IQ": {
-      "premiere": "2026-12-02T08:05+01:00",
-      "nom": "iQIYI, Inc."
-    },
     "LVWR": {
       "premiere": "2026-12-02T08:05+01:00",
       "nom": "LiveWire Group, Inc."
     },
-    "AIFU": {
-      "premiere": "2026-12-02T08:05+01:00",
-      "nom": "AIFU Inc."
-    },
-    "FWRD": {
-      "premiere": "2026-12-02T08:05+01:00",
-      "nom": "Forward Air Corporation"
-    },
-    "EROC": {
-      "premiere": "2026-12-02T08:05+01:00",
-      "nom": "ERock, Inc."
-    },
     "MYN": {
       "premiere": "2026-12-02T08:05+01:00",
       "nom": "Blackrock MuniYield New York Qu"
+    },
+    "NWL": {
+      "premiere": "2026-12-03T10:15+01:00",
+      "nom": "Newell Brands Inc."
+    },
+    "METC": {
+      "premiere": "2026-12-03T10:15+01:00",
+      "nom": "Ramaco Resources, Inc."
+    },
+    "INFQ": {
+      "premiere": "2026-12-03T10:15+01:00",
+      "nom": "Infleqtion, Inc."
+    },
+    "SI": {
+      "premiere": "2026-12-03T10:15+01:00",
+      "nom": "Shoulder Innovations, Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "IMOS",
-      "date": "24/11/2026",
-      "nom": "ChipMOS TECHNOLOGIES INC."
-    },
-    {
-      "symbole": "BW",
-      "date": "24/11/2026",
-      "nom": "Babcock & Wilcox Enterprises, I"
-    },
-    {
-      "symbole": "MPLT",
-      "date": "25/11/2026",
-      "nom": "MapLight Therapeutics, Inc."
-    },
-    {
-      "symbole": "CLARI.PA",
-      "date": "25/11/2026",
-      "nom": "CLARIANE SE"
-    },
     {
       "symbole": "LVWR",
       "date": "25/11/2026",
@@ -191,6 +171,26 @@
       "symbole": "CTRI",
       "date": "02/12/2026",
       "nom": "Centuri Holdings, Inc."
+    },
+    {
+      "symbole": "IQ",
+      "date": "03/12/2026",
+      "nom": "iQIYI, Inc."
+    },
+    {
+      "symbole": "AIFU",
+      "date": "03/12/2026",
+      "nom": "AIFU Inc."
+    },
+    {
+      "symbole": "FWRD",
+      "date": "03/12/2026",
+      "nom": "Forward Air Corporation"
+    },
+    {
+      "symbole": "EROC",
+      "date": "03/12/2026",
+      "nom": "ERock, Inc."
     }
   ]
 }
