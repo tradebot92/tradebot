@@ -16,52 +16,28 @@
       "premiere": "2026-12-04T16:42+01:00",
       "nom": "Jumia Technologies AG"
     },
-    "PD": {
-      "premiere": "2026-12-04T16:42+01:00",
-      "nom": "PagerDuty, Inc."
-    },
-    "TYRA": {
-      "premiere": "2026-12-04T16:42+01:00",
-      "nom": "Tyra Biosciences, Inc."
-    },
-    "BV": {
-      "premiere": "2026-12-04T16:42+01:00",
-      "nom": "BrightView Holdings, Inc."
-    },
     "FPI": {
       "premiere": "2026-12-04T16:42+01:00",
       "nom": "Farmland Partners Inc."
     },
-    "WLTH": {
-      "premiere": "2026-12-04T16:42+01:00",
-      "nom": "Wealthfront Corporation"
-    },
     "MYN": {
       "premiere": "2026-12-04T16:42+01:00",
       "nom": "Blackrock MuniYield New York Qu"
+    },
+    "LAES": {
+      "premiere": "2026-12-04T23:51+01:00",
+      "nom": "SEALSQ Corp"
+    },
+    "AI": {
+      "premiere": "2026-12-04T23:51+01:00",
+      "nom": "C3.ai, Inc."
+    },
+    "MOBI": {
+      "premiere": "2026-12-04T23:51+01:00",
+      "nom": "Mobia Medical, Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "TMC",
-      "date": "27/11/2026",
-      "nom": "TMC the metals company Inc."
-    },
-    {
-      "symbole": "AL2SI.PA",
-      "date": "27/11/2026",
-      "nom": "2CRSI"
-    },
-    {
-      "symbole": "UTZ",
-      "date": "28/11/2026",
-      "nom": "Utz Brands Inc"
-    },
-    {
-      "symbole": "MYN",
-      "date": "30/11/2026",
-      "nom": "Blackrock MuniYield New York Qu"
-    },
     {
       "symbole": "TE",
       "date": "30/11/2026",
@@ -191,6 +167,26 @@
       "symbole": "GOGO",
       "date": "04/12/2026",
       "nom": "Gogo Inc."
+    },
+    {
+      "symbole": "PD",
+      "date": "04/12/2026",
+      "nom": "PagerDuty, Inc."
+    },
+    {
+      "symbole": "TYRA",
+      "date": "04/12/2026",
+      "nom": "Tyra Biosciences, Inc."
+    },
+    {
+      "symbole": "BV",
+      "date": "04/12/2026",
+      "nom": "BrightView Holdings, Inc."
+    },
+    {
+      "symbole": "WLTH",
+      "date": "04/12/2026",
+      "nom": "Wealthfront Corporation"
     }
   ]
 }
