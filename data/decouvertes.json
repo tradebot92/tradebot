@@ -8,17 +8,9 @@
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "DV": {
-      "premiere": "2026-11-27T18:03+01:00",
-      "nom": "DoubleVerify Holdings, Inc."
-    },
     "JMIA": {
       "premiere": "2026-12-04T16:42+01:00",
       "nom": "Jumia Technologies AG"
-    },
-    "FPI": {
-      "premiere": "2026-12-04T16:42+01:00",
-      "nom": "Farmland Partners Inc."
     },
     "MYN": {
       "premiere": "2026-12-04T16:42+01:00",
@@ -28,36 +20,28 @@
       "premiere": "2026-12-04T23:51+01:00",
       "nom": "SEALSQ Corp"
     },
-    "AI": {
-      "premiere": "2026-12-04T23:51+01:00",
-      "nom": "C3.ai, Inc."
+    "XTND": {
+      "premiere": "2026-12-07T21:20+01:00",
+      "nom": "Xtend AI Robotics, Inc."
     },
-    "MOBI": {
-      "premiere": "2026-12-04T23:51+01:00",
-      "nom": "Mobia Medical, Inc."
+    "BLSH": {
+      "premiere": "2026-12-07T21:20+01:00",
+      "nom": "Bullish"
+    },
+    "BHFAP": {
+      "premiere": "2026-12-07T21:20+01:00",
+      "nom": "Brighthouse Financial, Inc. - D"
+    },
+    "IDT": {
+      "premiere": "2026-12-07T21:20+01:00",
+      "nom": "IDT Corporation"
+    },
+    "CRTO": {
+      "premiere": "2026-12-07T21:20+01:00",
+      "nom": "Criteo S.A."
     }
   },
   "sorties": [
-    {
-      "symbole": "TE",
-      "date": "30/11/2026",
-      "nom": "T1 Energy Inc."
-    },
-    {
-      "symbole": "AFYA",
-      "date": "30/11/2026",
-      "nom": "Afya Limited"
-    },
-    {
-      "symbole": "LBIRD.PA",
-      "date": "30/11/2026",
-      "nom": "LUMIBIRD"
-    },
-    {
-      "symbole": "SID",
-      "date": "30/11/2026",
-      "nom": "Companhia Siderurgica Nacional "
-    },
     {
       "symbole": "ZKH",
       "date": "30/11/2026",
@@ -187,6 +171,26 @@
       "symbole": "WLTH",
       "date": "04/12/2026",
       "nom": "Wealthfront Corporation"
+    },
+    {
+      "symbole": "DV",
+      "date": "07/12/2026",
+      "nom": "DoubleVerify Holdings, Inc."
+    },
+    {
+      "symbole": "FPI",
+      "date": "07/12/2026",
+      "nom": "Farmland Partners Inc."
+    },
+    {
+      "symbole": "AI",
+      "date": "07/12/2026",
+      "nom": "C3.ai, Inc."
+    },
+    {
+      "symbole": "MOBI",
+      "date": "07/12/2026",
+      "nom": "Mobia Medical, Inc."
     }
   ]
 }
