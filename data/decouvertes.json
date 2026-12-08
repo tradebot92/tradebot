@@ -2,76 +2,42 @@
   "actuel": {
     "PCQ": {
       "premiere": "2026-11-09T09:11+01:00",
-      "nom": "PCQ"
+      "nom": "PIMCO California Municipal Inco"
     },
     "AXTI": {
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "MYN": {
-      "premiere": "2026-12-04T16:42+01:00",
-      "nom": "Blackrock MuniYield New York Qu"
-    },
     "LAES": {
       "premiere": "2026-12-04T23:51+01:00",
       "nom": "SEALSQ Corp"
-    },
-    "XTND": {
-      "premiere": "2026-12-07T21:20+01:00",
-      "nom": "Xtend AI Robotics, Inc."
-    },
-    "BHFAP": {
-      "premiere": "2026-12-07T21:20+01:00",
-      "nom": "Brighthouse Financial, Inc. - D"
-    },
-    "IDT": {
-      "premiere": "2026-12-07T21:20+01:00",
-      "nom": "IDT Corporation"
     },
     "CRTO": {
       "premiere": "2026-12-07T21:20+01:00",
       "nom": "Criteo S.A."
     },
-    "BKV": {
-      "premiere": "2026-12-08T07:48+01:00",
-      "nom": "BKV Corporation"
+    "SENS": {
+      "premiere": "2026-12-08T20:11+01:00",
+      "nom": "Senseonics Holdings, Inc."
     },
-    "QDEL": {
-      "premiere": "2026-12-08T07:48+01:00",
-      "nom": "QuidelOrtho Corporation"
+    "ANNX": {
+      "premiere": "2026-12-08T20:11+01:00",
+      "nom": "Annexon, Inc."
+    },
+    "YEXT": {
+      "premiere": "2026-12-08T20:11+01:00",
+      "nom": "Yext, Inc."
+    },
+    "FOIL": {
+      "premiere": "2026-12-08T20:11+01:00",
+      "nom": "Londian Wason New Energy Tech I"
+    },
+    "USNA": {
+      "premiere": "2026-12-08T20:11+01:00",
+      "nom": "USANA Health Sciences, Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "ETRA",
-      "date": "01/12/2026",
-      "nom": "Electra Therapeutics, Inc."
-    },
-    {
-      "symbole": "IAM",
-      "date": "02/12/2026",
-      "nom": "Iambic Therapeutics, Inc."
-    },
-    {
-      "symbole": "TRXB",
-      "date": "02/12/2026",
-      "nom": "TRex Bio, Inc."
-    },
-    {
-      "symbole": "XRN",
-      "date": "02/12/2026",
-      "nom": "Chiron Real Estate Inc."
-    },
-    {
-      "symbole": "CTRI",
-      "date": "02/12/2026",
-      "nom": "Centuri Holdings, Inc."
-    },
-    {
-      "symbole": "IQ",
-      "date": "03/12/2026",
-      "nom": "iQIYI, Inc."
-    },
     {
       "symbole": "AIFU",
       "date": "03/12/2026",
@@ -191,6 +157,36 @@
       "symbole": "BLSH",
       "date": "08/12/2026",
       "nom": "Bullish"
+    },
+    {
+      "symbole": "MYN",
+      "date": "08/12/2026",
+      "nom": "Blackrock MuniYield New York Qu"
+    },
+    {
+      "symbole": "XTND",
+      "date": "08/12/2026",
+      "nom": "Xtend AI Robotics, Inc."
+    },
+    {
+      "symbole": "BHFAP",
+      "date": "08/12/2026",
+      "nom": "Brighthouse Financial, Inc. - D"
+    },
+    {
+      "symbole": "IDT",
+      "date": "08/12/2026",
+      "nom": "IDT Corporation"
+    },
+    {
+      "symbole": "BKV",
+      "date": "08/12/2026",
+      "nom": "BKV Corporation"
+    },
+    {
+      "symbole": "QDEL",
+      "date": "08/12/2026",
+      "nom": "QuidelOrtho Corporation"
     }
   ]
 }
