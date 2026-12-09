@@ -8,80 +8,40 @@
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "LAES": {
-      "premiere": "2026-12-04T23:51+01:00",
-      "nom": "SEALSQ Corp"
+    "WOOF": {
+      "premiere": "2026-12-09T22:52+01:00",
+      "nom": "Petco Health and Wellness Compa"
     },
-    "SENS": {
-      "premiere": "2026-12-08T20:11+01:00",
-      "nom": "Senseonics Holdings, Inc."
+    "HE": {
+      "premiere": "2026-12-09T22:52+01:00",
+      "nom": "Hawaiian Electric Industries, I"
     },
-    "ANNX": {
-      "premiere": "2026-12-08T20:11+01:00",
-      "nom": "Annexon, Inc."
+    "IQ": {
+      "premiere": "2026-12-09T22:52+01:00",
+      "nom": "iQIYI, Inc."
     },
-    "YEXT": {
-      "premiere": "2026-12-08T20:11+01:00",
-      "nom": "Yext, Inc."
+    "OPTU": {
+      "premiere": "2026-12-09T22:52+01:00",
+      "nom": "Optimum Communications, Inc."
     },
-    "USNA": {
-      "premiere": "2026-12-08T20:11+01:00",
-      "nom": "USANA Health Sciences, Inc."
+    "MPLT": {
+      "premiere": "2026-12-09T22:52+01:00",
+      "nom": "MapLight Therapeutics, Inc."
     },
-    "WLY": {
-      "premiere": "2026-12-09T05:11+01:00",
-      "nom": "John Wiley & Sons, Inc."
+    "FOIL": {
+      "premiere": "2026-12-09T22:52+01:00",
+      "nom": "Londian Wason New Energy Tech I"
     },
-    "WLYB": {
-      "premiere": "2026-12-09T05:11+01:00",
-      "nom": "John Wiley & Sons, Inc."
+    "LCID": {
+      "premiere": "2026-12-09T22:52+01:00",
+      "nom": "Lucid Group, Inc."
     },
-    "TRXB": {
-      "premiere": "2026-12-09T05:11+01:00",
-      "nom": "TRex Bio, Inc."
+    "MYN": {
+      "premiere": "2026-12-09T22:52+01:00",
+      "nom": "Blackrock MuniYield New York Qu"
     }
   },
   "sorties": [
-    {
-      "symbole": "EROC",
-      "date": "03/12/2026",
-      "nom": "ERock, Inc."
-    },
-    {
-      "symbole": "LVWR",
-      "date": "04/12/2026",
-      "nom": "LiveWire Group, Inc."
-    },
-    {
-      "symbole": "MYN",
-      "date": "04/12/2026",
-      "nom": "Blackrock MuniYield New York Qu"
-    },
-    {
-      "symbole": "NWL",
-      "date": "04/12/2026",
-      "nom": "Newell Brands Inc."
-    },
-    {
-      "symbole": "METC",
-      "date": "04/12/2026",
-      "nom": "Ramaco Resources, Inc."
-    },
-    {
-      "symbole": "SI",
-      "date": "04/12/2026",
-      "nom": "Shoulder Innovations, Inc."
-    },
-    {
-      "symbole": "LAES",
-      "date": "04/12/2026",
-      "nom": "SEALSQ Corp"
-    },
-    {
-      "symbole": "INFQ",
-      "date": "04/12/2026",
-      "nom": "Infleqtion, Inc."
-    },
     {
       "symbole": "IAM",
       "date": "04/12/2026",
@@ -191,6 +151,46 @@
       "symbole": "FOIL",
       "date": "09/12/2026",
       "nom": "Londian Wason New Energy Tech I"
+    },
+    {
+      "symbole": "LAES",
+      "date": "09/12/2026",
+      "nom": "SEALSQ Corp"
+    },
+    {
+      "symbole": "SENS",
+      "date": "09/12/2026",
+      "nom": "Senseonics Holdings, Inc."
+    },
+    {
+      "symbole": "ANNX",
+      "date": "09/12/2026",
+      "nom": "Annexon, Inc."
+    },
+    {
+      "symbole": "YEXT",
+      "date": "09/12/2026",
+      "nom": "Yext, Inc."
+    },
+    {
+      "symbole": "USNA",
+      "date": "09/12/2026",
+      "nom": "USANA Health Sciences, Inc."
+    },
+    {
+      "symbole": "WLY",
+      "date": "09/12/2026",
+      "nom": "John Wiley & Sons, Inc."
+    },
+    {
+      "symbole": "WLYB",
+      "date": "09/12/2026",
+      "nom": "John Wiley & Sons, Inc."
+    },
+    {
+      "symbole": "TRXB",
+      "date": "09/12/2026",
+      "nom": "TRex Bio, Inc."
     }
   ]
 }
