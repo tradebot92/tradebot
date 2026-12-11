@@ -8,75 +8,40 @@
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "WOOF": {
-      "premiere": "2026-12-09T22:52+01:00",
-      "nom": "Petco Health and Wellness Compa"
-    },
-    "LCID": {
-      "premiere": "2026-12-09T22:52+01:00",
-      "nom": "Lucid Group, Inc."
-    },
     "MYN": {
       "premiere": "2026-12-09T22:52+01:00",
       "nom": "Blackrock MuniYield New York Qu"
     },
-    "LAES": {
-      "premiere": "2026-12-11T00:38+01:00",
-      "nom": "SEALSQ Corp"
+    "SFIX": {
+      "premiere": "2026-12-12T00:59+01:00",
+      "nom": "Stitch Fix, Inc."
     },
-    "BIOA": {
-      "premiere": "2026-12-11T00:38+01:00",
-      "nom": "BioAge Labs, Inc."
+    "TRLV": {
+      "premiere": "2026-12-12T00:59+01:00",
+      "nom": "Trulieve Cannabis Corp. Subordi"
     },
-    "MATW": {
-      "premiere": "2026-12-11T00:38+01:00",
-      "nom": "Matthews International Corporat"
+    "XTND": {
+      "premiere": "2026-12-12T00:59+01:00",
+      "nom": "Xtend AI Robotics, Inc."
     },
-    "GERN": {
-      "premiere": "2026-12-11T00:38+01:00",
-      "nom": "Geron Corporation"
+    "WU": {
+      "premiere": "2026-12-12T00:59+01:00",
+      "nom": "Western Union Company (The)"
     },
-    "UBI.PA": {
-      "premiere": "2026-12-11T00:38+01:00",
-      "nom": "UBISOFT ENTERTAIN"
+    "ALMS": {
+      "premiere": "2026-12-12T00:59+01:00",
+      "nom": "Alumis Inc."
+    },
+    "ARL": {
+      "premiere": "2026-12-12T00:59+01:00",
+      "nom": "American Realty Investors, Inc."
+    },
+    "ANNX": {
+      "premiere": "2026-12-12T00:59+01:00",
+      "nom": "Annexon, Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "TYRA",
-      "date": "04/12/2026",
-      "nom": "Tyra Biosciences, Inc."
-    },
-    {
-      "symbole": "BV",
-      "date": "04/12/2026",
-      "nom": "BrightView Holdings, Inc."
-    },
-    {
-      "symbole": "WLTH",
-      "date": "04/12/2026",
-      "nom": "Wealthfront Corporation"
-    },
-    {
-      "symbole": "DV",
-      "date": "07/12/2026",
-      "nom": "DoubleVerify Holdings, Inc."
-    },
-    {
-      "symbole": "FPI",
-      "date": "07/12/2026",
-      "nom": "Farmland Partners Inc."
-    },
-    {
-      "symbole": "AI",
-      "date": "07/12/2026",
-      "nom": "C3.ai, Inc."
-    },
-    {
-      "symbole": "MOBI",
-      "date": "07/12/2026",
-      "nom": "Mobia Medical, Inc."
-    },
     {
       "symbole": "JMIA",
       "date": "08/12/2026",
@@ -191,6 +156,41 @@
       "symbole": "FOIL",
       "date": "11/12/2026",
       "nom": "Londian Wason New Energy Tech I"
+    },
+    {
+      "symbole": "WOOF",
+      "date": "12/12/2026",
+      "nom": "Petco Health and Wellness Compa"
+    },
+    {
+      "symbole": "LCID",
+      "date": "12/12/2026",
+      "nom": "Lucid Group, Inc."
+    },
+    {
+      "symbole": "LAES",
+      "date": "12/12/2026",
+      "nom": "SEALSQ Corp"
+    },
+    {
+      "symbole": "BIOA",
+      "date": "12/12/2026",
+      "nom": "BioAge Labs, Inc."
+    },
+    {
+      "symbole": "MATW",
+      "date": "12/12/2026",
+      "nom": "Matthews International Corporat"
+    },
+    {
+      "symbole": "GERN",
+      "date": "12/12/2026",
+      "nom": "Geron Corporation"
+    },
+    {
+      "symbole": "UBI.PA",
+      "date": "12/12/2026",
+      "nom": "UBISOFT ENTERTAIN"
     }
   ]
 }
