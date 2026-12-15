@@ -8,80 +8,40 @@
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "MYN": {
-      "premiere": "2026-12-09T22:52+01:00",
-      "nom": "Blackrock MuniYield New York Qu"
+    "LAES": {
+      "premiere": "2026-12-15T03:58+01:00",
+      "nom": "SEALSQ Corp"
     },
-    "SFIX": {
-      "premiere": "2026-12-12T00:59+01:00",
-      "nom": "Stitch Fix, Inc."
+    "IAM": {
+      "premiere": "2026-12-15T03:58+01:00",
+      "nom": "Iambic Therapeutics, Inc."
     },
-    "TRLV": {
-      "premiere": "2026-12-12T00:59+01:00",
-      "nom": "Trulieve Cannabis Corp. Subordi"
+    "TMCI": {
+      "premiere": "2026-12-15T03:58+01:00",
+      "nom": "Treace Medical Concepts, Inc."
     },
-    "XTND": {
-      "premiere": "2026-12-12T00:59+01:00",
-      "nom": "Xtend AI Robotics, Inc."
+    "OPEN": {
+      "premiere": "2026-12-15T03:58+01:00",
+      "nom": "Opendoor Technologies Inc"
     },
-    "WU": {
-      "premiere": "2026-12-12T00:59+01:00",
-      "nom": "Western Union Company (The)"
+    "IQMX": {
+      "premiere": "2026-12-15T03:58+01:00",
+      "nom": "IQM Quantum Computers Oyj"
     },
-    "ALMS": {
-      "premiere": "2026-12-12T00:59+01:00",
-      "nom": "Alumis Inc."
+    "STDN": {
+      "premiere": "2026-12-15T03:58+01:00",
+      "nom": "Standard Nuclear, Inc."
     },
-    "ARL": {
-      "premiere": "2026-12-12T00:59+01:00",
-      "nom": "American Realty Investors, Inc."
+    "AVLN": {
+      "premiere": "2026-12-15T03:58+01:00",
+      "nom": "Avalyn Pharma Inc."
     },
-    "ANNX": {
-      "premiere": "2026-12-12T00:59+01:00",
-      "nom": "Annexon, Inc."
+    "ALMR": {
+      "premiere": "2026-12-15T03:58+01:00",
+      "nom": "Alamar Biosciences, Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "JMIA",
-      "date": "08/12/2026",
-      "nom": "Jumia Technologies AG"
-    },
-    {
-      "symbole": "BLSH",
-      "date": "08/12/2026",
-      "nom": "Bullish"
-    },
-    {
-      "symbole": "MYN",
-      "date": "08/12/2026",
-      "nom": "Blackrock MuniYield New York Qu"
-    },
-    {
-      "symbole": "XTND",
-      "date": "08/12/2026",
-      "nom": "Xtend AI Robotics, Inc."
-    },
-    {
-      "symbole": "BHFAP",
-      "date": "08/12/2026",
-      "nom": "Brighthouse Financial, Inc. - D"
-    },
-    {
-      "symbole": "IDT",
-      "date": "08/12/2026",
-      "nom": "IDT Corporation"
-    },
-    {
-      "symbole": "BKV",
-      "date": "08/12/2026",
-      "nom": "BKV Corporation"
-    },
-    {
-      "symbole": "QDEL",
-      "date": "08/12/2026",
-      "nom": "QuidelOrtho Corporation"
-    },
     {
       "symbole": "CRTO",
       "date": "09/12/2026",
@@ -191,6 +151,46 @@
       "symbole": "UBI.PA",
       "date": "12/12/2026",
       "nom": "UBISOFT ENTERTAIN"
+    },
+    {
+      "symbole": "MYN",
+      "date": "15/12/2026",
+      "nom": "Blackrock MuniYield New York Qu"
+    },
+    {
+      "symbole": "SFIX",
+      "date": "15/12/2026",
+      "nom": "Stitch Fix, Inc."
+    },
+    {
+      "symbole": "TRLV",
+      "date": "15/12/2026",
+      "nom": "Trulieve Cannabis Corp. Subordi"
+    },
+    {
+      "symbole": "XTND",
+      "date": "15/12/2026",
+      "nom": "Xtend AI Robotics, Inc."
+    },
+    {
+      "symbole": "WU",
+      "date": "15/12/2026",
+      "nom": "Western Union Company (The)"
+    },
+    {
+      "symbole": "ALMS",
+      "date": "15/12/2026",
+      "nom": "Alumis Inc."
+    },
+    {
+      "symbole": "ARL",
+      "date": "15/12/2026",
+      "nom": "American Realty Investors, Inc."
+    },
+    {
+      "symbole": "ANNX",
+      "date": "15/12/2026",
+      "nom": "Annexon, Inc."
     }
   ]
 }
