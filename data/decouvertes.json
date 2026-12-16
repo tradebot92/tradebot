@@ -12,14 +12,6 @@
       "premiere": "2026-12-15T03:58+01:00",
       "nom": "SEALSQ Corp"
     },
-    "IAM": {
-      "premiere": "2026-12-15T03:58+01:00",
-      "nom": "Iambic Therapeutics, Inc."
-    },
-    "TMCI": {
-      "premiere": "2026-12-15T03:58+01:00",
-      "nom": "Treace Medical Concepts, Inc."
-    },
     "OPEN": {
       "premiere": "2026-12-15T03:58+01:00",
       "nom": "Opendoor Technologies Inc"
@@ -28,45 +20,28 @@
       "premiere": "2026-12-15T03:58+01:00",
       "nom": "IQM Quantum Computers Oyj"
     },
-    "STDN": {
-      "premiere": "2026-12-15T03:58+01:00",
-      "nom": "Standard Nuclear, Inc."
+    "ABSI": {
+      "premiere": "2026-12-16T03:42+01:00",
+      "nom": "Absci Corporation"
     },
-    "AVLN": {
-      "premiere": "2026-12-15T03:58+01:00",
-      "nom": "Avalyn Pharma Inc."
+    "XTND": {
+      "premiere": "2026-12-16T03:42+01:00",
+      "nom": "Xtend AI Robotics, Inc."
     },
-    "ALMR": {
-      "premiere": "2026-12-15T03:58+01:00",
-      "nom": "Alamar Biosciences, Inc."
+    "WOLF": {
+      "premiere": "2026-12-16T03:42+01:00",
+      "nom": "Wolfspeed, Inc."
+    },
+    "XXI": {
+      "premiere": "2026-12-16T03:42+01:00",
+      "nom": "Twenty One Capital, Inc."
+    },
+    "MYN": {
+      "premiere": "2026-12-16T03:42+01:00",
+      "nom": "Blackrock MuniYield New York Qu"
     }
   },
   "sorties": [
-    {
-      "symbole": "CRTO",
-      "date": "09/12/2026",
-      "nom": "Criteo S.A."
-    },
-    {
-      "symbole": "FOIL",
-      "date": "09/12/2026",
-      "nom": "Londian Wason New Energy Tech I"
-    },
-    {
-      "symbole": "LAES",
-      "date": "09/12/2026",
-      "nom": "SEALSQ Corp"
-    },
-    {
-      "symbole": "SENS",
-      "date": "09/12/2026",
-      "nom": "Senseonics Holdings, Inc."
-    },
-    {
-      "symbole": "ANNX",
-      "date": "09/12/2026",
-      "nom": "Annexon, Inc."
-    },
     {
       "symbole": "YEXT",
       "date": "09/12/2026",
@@ -191,6 +166,31 @@
       "symbole": "ANNX",
       "date": "15/12/2026",
       "nom": "Annexon, Inc."
+    },
+    {
+      "symbole": "IAM",
+      "date": "16/12/2026",
+      "nom": "Iambic Therapeutics, Inc."
+    },
+    {
+      "symbole": "TMCI",
+      "date": "16/12/2026",
+      "nom": "Treace Medical Concepts, Inc."
+    },
+    {
+      "symbole": "STDN",
+      "date": "16/12/2026",
+      "nom": "Standard Nuclear, Inc."
+    },
+    {
+      "symbole": "AVLN",
+      "date": "16/12/2026",
+      "nom": "Avalyn Pharma Inc."
+    },
+    {
+      "symbole": "ALMR",
+      "date": "16/12/2026",
+      "nom": "Alamar Biosciences, Inc."
     }
   ]
 }
