@@ -24,10 +24,6 @@
       "premiere": "2026-12-16T18:39+01:00",
       "nom": "Criteo S.A."
     },
-    "ANNX": {
-      "premiere": "2026-12-16T18:39+01:00",
-      "nom": "Annexon, Inc."
-    },
     "FLNC": {
       "premiere": "2026-12-16T18:39+01:00",
       "nom": "Fluence Energy, Inc."
@@ -36,22 +32,16 @@
       "premiere": "2026-12-16T18:39+01:00",
       "nom": "Electra Therapeutics, Inc."
     },
-    "HTZ": {
-      "premiere": "2026-12-16T18:39+01:00",
-      "nom": "Hertz Global Holdings, Inc"
+    "LAES": {
+      "premiere": "2026-12-17T00:37+01:00",
+      "nom": "SEALSQ Corp"
+    },
+    "ICHR": {
+      "premiere": "2026-12-17T00:37+01:00",
+      "nom": "Ichor Holdings"
     }
   },
   "sorties": [
-    {
-      "symbole": "IQ",
-      "date": "11/12/2026",
-      "nom": "iQIYI, Inc."
-    },
-    {
-      "symbole": "OPTU",
-      "date": "11/12/2026",
-      "nom": "Optimum Communications, Inc."
-    },
     {
       "symbole": "MPLT",
       "date": "11/12/2026",
@@ -191,6 +181,16 @@
       "symbole": "XXI",
       "date": "16/12/2026",
       "nom": "Twenty One Capital, Inc."
+    },
+    {
+      "symbole": "ANNX",
+      "date": "17/12/2026",
+      "nom": "Annexon, Inc."
+    },
+    {
+      "symbole": "HTZ",
+      "date": "17/12/2026",
+      "nom": "Hertz Global Holdings, Inc"
     }
   ]
 }
