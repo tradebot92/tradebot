@@ -2,7 +2,7 @@
   "actuel": {
     "PCQ": {
       "premiere": "2026-11-09T09:11+01:00",
-      "nom": "PCQ"
+      "nom": "PIMCO California Municipal Inco"
     },
     "AXTI": {
       "premiere": "2026-11-12T16:40+01:00",
@@ -20,10 +20,6 @@
       "premiere": "2026-12-17T19:45+01:00",
       "nom": "Iambic Therapeutics, Inc."
     },
-    "IHS": {
-      "premiere": "2026-12-17T19:45+01:00",
-      "nom": "IHS Holding Limited"
-    },
     "IA": {
       "premiere": "2026-12-17T19:45+01:00",
       "nom": "Innovative Solutions and Suppor"
@@ -32,31 +28,20 @@
       "premiere": "2026-12-17T19:45+01:00",
       "nom": "BlossomHill Therapeutics, Inc."
     },
-    "KYTX": {
-      "premiere": "2026-12-17T19:45+01:00",
-      "nom": "Kyverna Therapeutics, Inc."
+    "ANNX": {
+      "premiere": "2026-12-17T23:36+01:00",
+      "nom": "Annexon, Inc."
     },
-    "RXT": {
-      "premiere": "2026-12-17T19:45+01:00",
-      "nom": "Rackspace Technology, Inc."
+    "ABSI": {
+      "premiere": "2026-12-17T23:36+01:00",
+      "nom": "Absci Corporation"
+    },
+    "EXK": {
+      "premiere": "2026-12-17T23:36+01:00",
+      "nom": "Endeavour Silver Corporation"
     }
   },
   "sorties": [
-    {
-      "symbole": "UBI.PA",
-      "date": "12/12/2026",
-      "nom": "UBISOFT ENTERTAIN"
-    },
-    {
-      "symbole": "MYN",
-      "date": "15/12/2026",
-      "nom": "Blackrock MuniYield New York Qu"
-    },
-    {
-      "symbole": "SFIX",
-      "date": "15/12/2026",
-      "nom": "Stitch Fix, Inc."
-    },
     {
       "symbole": "TRLV",
       "date": "15/12/2026",
@@ -191,6 +176,21 @@
       "symbole": "ICHR",
       "date": "17/12/2026",
       "nom": "Ichor Holdings"
+    },
+    {
+      "symbole": "IHS",
+      "date": "17/12/2026",
+      "nom": "IHS Holding Limited"
+    },
+    {
+      "symbole": "KYTX",
+      "date": "17/12/2026",
+      "nom": "Kyverna Therapeutics, Inc."
+    },
+    {
+      "symbole": "RXT",
+      "date": "17/12/2026",
+      "nom": "Rackspace Technology, Inc."
     }
   ]
 }
