@@ -8,80 +8,40 @@
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "WOLF": {
-      "premiere": "2026-12-17T19:45+01:00",
-      "nom": "Wolfspeed, Inc."
+    "TRVG": {
+      "premiere": "2026-12-18T19:16+01:00",
+      "nom": "trivago N.V."
     },
-    "IAM": {
-      "premiere": "2026-12-17T19:45+01:00",
-      "nom": "Iambic Therapeutics, Inc."
+    "LAES": {
+      "premiere": "2026-12-18T19:16+01:00",
+      "nom": "SEALSQ Corp"
     },
-    "IA": {
-      "premiere": "2026-12-17T19:45+01:00",
-      "nom": "Innovative Solutions and Suppor"
+    "NWCL": {
+      "premiere": "2026-12-18T19:16+01:00",
+      "nom": "newcleo plc"
     },
-    "BLSM": {
-      "premiere": "2026-12-17T19:45+01:00",
-      "nom": "BlossomHill Therapeutics, Inc."
+    "YSS": {
+      "premiere": "2026-12-18T19:16+01:00",
+      "nom": "York Space Systems Inc."
     },
-    "ANNX": {
-      "premiere": "2026-12-17T23:36+01:00",
-      "nom": "Annexon, Inc."
+    "SPIR": {
+      "premiere": "2026-12-18T19:16+01:00",
+      "nom": "Spire Global, Inc."
     },
-    "ABSI": {
-      "premiere": "2026-12-17T23:36+01:00",
-      "nom": "Absci Corporation"
+    "BBAI": {
+      "premiere": "2026-12-18T19:16+01:00",
+      "nom": "BigBear.ai, Inc."
     },
-    "EXK": {
-      "premiere": "2026-12-17T23:36+01:00",
-      "nom": "Endeavour Silver Corporation"
+    "AMPX": {
+      "premiere": "2026-12-18T19:16+01:00",
+      "nom": "Amprius Technologies, Inc."
     },
-    "KYTX": {
-      "premiere": "2026-12-18T14:29+01:00",
-      "nom": "Kyverna Therapeutics, Inc."
+    "MYN": {
+      "premiere": "2026-12-18T19:16+01:00",
+      "nom": "Blackrock MuniYield New York Qu"
     }
   },
   "sorties": [
-    {
-      "symbole": "XTND",
-      "date": "15/12/2026",
-      "nom": "Xtend AI Robotics, Inc."
-    },
-    {
-      "symbole": "WU",
-      "date": "15/12/2026",
-      "nom": "Western Union Company (The)"
-    },
-    {
-      "symbole": "ALMS",
-      "date": "15/12/2026",
-      "nom": "Alumis Inc."
-    },
-    {
-      "symbole": "ARL",
-      "date": "15/12/2026",
-      "nom": "American Realty Investors, Inc."
-    },
-    {
-      "symbole": "ANNX",
-      "date": "15/12/2026",
-      "nom": "Annexon, Inc."
-    },
-    {
-      "symbole": "IAM",
-      "date": "16/12/2026",
-      "nom": "Iambic Therapeutics, Inc."
-    },
-    {
-      "symbole": "TMCI",
-      "date": "16/12/2026",
-      "nom": "Treace Medical Concepts, Inc."
-    },
-    {
-      "symbole": "STDN",
-      "date": "16/12/2026",
-      "nom": "Standard Nuclear, Inc."
-    },
     {
       "symbole": "AVLN",
       "date": "16/12/2026",
@@ -191,6 +151,46 @@
       "symbole": "AUB.PA",
       "date": "18/12/2026",
       "nom": "AUBAY"
+    },
+    {
+      "symbole": "WOLF",
+      "date": "18/12/2026",
+      "nom": "Wolfspeed, Inc."
+    },
+    {
+      "symbole": "IAM",
+      "date": "18/12/2026",
+      "nom": "Iambic Therapeutics, Inc."
+    },
+    {
+      "symbole": "IA",
+      "date": "18/12/2026",
+      "nom": "Innovative Solutions and Suppor"
+    },
+    {
+      "symbole": "BLSM",
+      "date": "18/12/2026",
+      "nom": "BlossomHill Therapeutics, Inc."
+    },
+    {
+      "symbole": "ANNX",
+      "date": "18/12/2026",
+      "nom": "Annexon, Inc."
+    },
+    {
+      "symbole": "ABSI",
+      "date": "18/12/2026",
+      "nom": "Absci Corporation"
+    },
+    {
+      "symbole": "EXK",
+      "date": "18/12/2026",
+      "nom": "Endeavour Silver Corporation"
+    },
+    {
+      "symbole": "KYTX",
+      "date": "18/12/2026",
+      "nom": "Kyverna Therapeutics, Inc."
     }
   ]
 }
