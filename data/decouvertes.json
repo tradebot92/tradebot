@@ -24,39 +24,24 @@
       "premiere": "2026-12-18T19:16+01:00",
       "nom": "York Space Systems Inc."
     },
-    "SPIR": {
-      "premiere": "2026-12-18T19:16+01:00",
-      "nom": "Spire Global, Inc."
-    },
-    "BBAI": {
-      "premiere": "2026-12-18T19:16+01:00",
-      "nom": "BigBear.ai, Inc."
-    },
-    "AMPX": {
-      "premiere": "2026-12-18T19:16+01:00",
-      "nom": "Amprius Technologies, Inc."
-    },
     "MYN": {
       "premiere": "2026-12-18T19:16+01:00",
       "nom": "Blackrock MuniYield New York Qu"
+    },
+    "SMR": {
+      "premiere": "2026-12-18T23:15+01:00",
+      "nom": "NuScale Power Corporation"
+    },
+    "HOS": {
+      "premiere": "2026-12-18T23:15+01:00",
+      "nom": "Hornbeck Offshore Services, Inc"
+    },
+    "FMC": {
+      "premiere": "2026-12-18T23:15+01:00",
+      "nom": "FMC Corporation"
     }
   },
   "sorties": [
-    {
-      "symbole": "AVLN",
-      "date": "16/12/2026",
-      "nom": "Avalyn Pharma Inc."
-    },
-    {
-      "symbole": "ALMR",
-      "date": "16/12/2026",
-      "nom": "Alamar Biosciences, Inc."
-    },
-    {
-      "symbole": "LAES",
-      "date": "16/12/2026",
-      "nom": "SEALSQ Corp"
-    },
     {
       "symbole": "OPEN",
       "date": "16/12/2026",
@@ -191,6 +176,21 @@
       "symbole": "KYTX",
       "date": "18/12/2026",
       "nom": "Kyverna Therapeutics, Inc."
+    },
+    {
+      "symbole": "SPIR",
+      "date": "18/12/2026",
+      "nom": "Spire Global, Inc."
+    },
+    {
+      "symbole": "BBAI",
+      "date": "18/12/2026",
+      "nom": "BigBear.ai, Inc."
+    },
+    {
+      "symbole": "AMPX",
+      "date": "18/12/2026",
+      "nom": "Amprius Technologies, Inc."
     }
   ]
 }
