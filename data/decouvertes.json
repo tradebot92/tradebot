@@ -8,10 +8,6 @@
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "AUB.PA": {
-      "premiere": "2026-12-17T14:53+01:00",
-      "nom": "AUBAY"
-    },
     "WOLF": {
       "premiere": "2026-12-17T19:45+01:00",
       "nom": "Wolfspeed, Inc."
@@ -39,14 +35,13 @@
     "EXK": {
       "premiere": "2026-12-17T23:36+01:00",
       "nom": "Endeavour Silver Corporation"
+    },
+    "KYTX": {
+      "premiere": "2026-12-18T14:29+01:00",
+      "nom": "Kyverna Therapeutics, Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "TRLV",
-      "date": "15/12/2026",
-      "nom": "Trulieve Cannabis Corp. Subordi"
-    },
     {
       "symbole": "XTND",
       "date": "15/12/2026",
@@ -191,6 +186,11 @@
       "symbole": "RXT",
       "date": "17/12/2026",
       "nom": "Rackspace Technology, Inc."
+    },
+    {
+      "symbole": "AUB.PA",
+      "date": "18/12/2026",
+      "nom": "AUBAY"
     }
   ]
 }
