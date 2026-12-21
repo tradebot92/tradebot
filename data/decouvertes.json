@@ -2,81 +2,42 @@
   "actuel": {
     "PCQ": {
       "premiere": "2026-11-09T09:11+01:00",
-      "nom": "PIMCO California Municipal Inco"
+      "nom": "PCQ"
     },
     "AXTI": {
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "TRVG": {
-      "premiere": "2026-12-18T19:16+01:00",
-      "nom": "trivago N.V."
-    },
-    "LAES": {
-      "premiere": "2026-12-18T19:16+01:00",
-      "nom": "SEALSQ Corp"
-    },
-    "NWCL": {
-      "premiere": "2026-12-18T19:16+01:00",
-      "nom": "newcleo plc"
-    },
-    "YSS": {
-      "premiere": "2026-12-18T19:16+01:00",
-      "nom": "York Space Systems Inc."
-    },
     "MYN": {
       "premiere": "2026-12-18T19:16+01:00",
       "nom": "Blackrock MuniYield New York Qu"
     },
-    "SMR": {
-      "premiere": "2026-12-18T23:15+01:00",
-      "nom": "NuScale Power Corporation"
+    "MLYS": {
+      "premiere": "2026-12-21T17:25+01:00",
+      "nom": "Mineralys Therapeutics, Inc."
     },
-    "HOS": {
-      "premiere": "2026-12-18T23:15+01:00",
-      "nom": "Hornbeck Offshore Services, Inc"
+    "CARS": {
+      "premiere": "2026-12-21T17:25+01:00",
+      "nom": "Cars.com Inc."
     },
-    "FMC": {
-      "premiere": "2026-12-18T23:15+01:00",
-      "nom": "FMC Corporation"
+    "KNOP": {
+      "premiere": "2026-12-21T17:25+01:00",
+      "nom": "KNOT Offshore Partners LP"
+    },
+    "SANA": {
+      "premiere": "2026-12-21T17:25+01:00",
+      "nom": "Sana Biotechnology, Inc."
+    },
+    "TROX": {
+      "premiere": "2026-12-21T17:25+01:00",
+      "nom": "Tronox Holdings plc"
+    },
+    "NAVI": {
+      "premiere": "2026-12-21T17:25+01:00",
+      "nom": "Navient Holdings, Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "OPEN",
-      "date": "16/12/2026",
-      "nom": "Opendoor Technologies Inc"
-    },
-    {
-      "symbole": "IQMX",
-      "date": "16/12/2026",
-      "nom": "IQM Quantum Computers Oyj"
-    },
-    {
-      "symbole": "XTND",
-      "date": "16/12/2026",
-      "nom": "Xtend AI Robotics, Inc."
-    },
-    {
-      "symbole": "WOLF",
-      "date": "16/12/2026",
-      "nom": "Wolfspeed, Inc."
-    },
-    {
-      "symbole": "XXI",
-      "date": "16/12/2026",
-      "nom": "Twenty One Capital, Inc."
-    },
-    {
-      "symbole": "ANNX",
-      "date": "17/12/2026",
-      "nom": "Annexon, Inc."
-    },
-    {
-      "symbole": "HTZ",
-      "date": "17/12/2026",
-      "nom": "Hertz Global Holdings, Inc"
-    },
     {
       "symbole": "FLNC",
       "date": "17/12/2026",
@@ -191,6 +152,41 @@
       "symbole": "AMPX",
       "date": "18/12/2026",
       "nom": "Amprius Technologies, Inc."
+    },
+    {
+      "symbole": "TRVG",
+      "date": "21/12/2026",
+      "nom": "trivago N.V."
+    },
+    {
+      "symbole": "LAES",
+      "date": "21/12/2026",
+      "nom": "SEALSQ Corp"
+    },
+    {
+      "symbole": "NWCL",
+      "date": "21/12/2026",
+      "nom": "newcleo plc"
+    },
+    {
+      "symbole": "YSS",
+      "date": "21/12/2026",
+      "nom": "York Space Systems Inc."
+    },
+    {
+      "symbole": "SMR",
+      "date": "21/12/2026",
+      "nom": "NuScale Power Corporation"
+    },
+    {
+      "symbole": "HOS",
+      "date": "21/12/2026",
+      "nom": "Hornbeck Offshore Services, Inc"
+    },
+    {
+      "symbole": "FMC",
+      "date": "21/12/2026",
+      "nom": "FMC Corporation"
     }
   ]
 }
