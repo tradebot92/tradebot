@@ -8,65 +8,40 @@
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "EIKN": {
-      "premiere": "2026-12-22T00:10+01:00",
-      "nom": "Eikon Therapeutics, Inc."
-    },
-    "PEPG": {
-      "premiere": "2026-12-22T15:42+01:00",
-      "nom": "PepGen Inc."
-    },
     "UAMY": {
       "premiere": "2026-12-22T15:42+01:00",
       "nom": "United States Antimony Corporat"
-    },
-    "CRD-B": {
-      "premiere": "2026-12-22T15:42+01:00",
-      "nom": "Crawford & Company"
     },
     "FLO": {
       "premiere": "2026-12-22T15:42+01:00",
       "nom": "Flowers Foods, Inc."
     },
-    "SLVM": {
-      "premiere": "2026-12-22T15:42+01:00",
-      "nom": "Sylvamo Corporation"
-    },
-    "XTND": {
-      "premiere": "2026-12-22T15:42+01:00",
-      "nom": "Xtend AI Robotics, Inc."
-    },
     "MYN": {
       "premiere": "2026-12-22T15:42+01:00",
       "nom": "Blackrock MuniYield New York Qu"
+    },
+    "KOS": {
+      "premiere": "2026-12-22T21:37+01:00",
+      "nom": "Kosmos Energy Ltd."
+    },
+    "DAO": {
+      "premiere": "2026-12-22T21:37+01:00",
+      "nom": "Youdao, Inc."
+    },
+    "API": {
+      "premiere": "2026-12-22T21:37+01:00",
+      "nom": "Agora, Inc."
+    },
+    "BAND": {
+      "premiere": "2026-12-22T21:37+01:00",
+      "nom": "Bandwidth Inc."
+    },
+    "DDL": {
+      "premiere": "2026-12-22T21:37+01:00",
+      "nom": "Dingdong (Cayman) Limited"
     }
   },
   "sorties": [
-    {
-      "symbole": "RXT",
-      "date": "17/12/2026",
-      "nom": "Rackspace Technology, Inc."
-    },
-    {
-      "symbole": "AUB.PA",
-      "date": "18/12/2026",
-      "nom": "AUBAY"
-    },
-    {
-      "symbole": "WOLF",
-      "date": "18/12/2026",
-      "nom": "Wolfspeed, Inc."
-    },
-    {
-      "symbole": "IAM",
-      "date": "18/12/2026",
-      "nom": "Iambic Therapeutics, Inc."
-    },
-    {
-      "symbole": "IA",
-      "date": "18/12/2026",
-      "nom": "Innovative Solutions and Suppor"
-    },
     {
       "symbole": "BLSM",
       "date": "18/12/2026",
@@ -191,6 +166,31 @@
       "symbole": "CTEV",
       "date": "22/12/2026",
       "nom": "Claritev Corporation"
+    },
+    {
+      "symbole": "EIKN",
+      "date": "22/12/2026",
+      "nom": "Eikon Therapeutics, Inc."
+    },
+    {
+      "symbole": "PEPG",
+      "date": "22/12/2026",
+      "nom": "PepGen Inc."
+    },
+    {
+      "symbole": "CRD-B",
+      "date": "22/12/2026",
+      "nom": "Crawford & Company"
+    },
+    {
+      "symbole": "SLVM",
+      "date": "22/12/2026",
+      "nom": "Sylvamo Corporation"
+    },
+    {
+      "symbole": "XTND",
+      "date": "22/12/2026",
+      "nom": "Xtend AI Robotics, Inc."
     }
   ]
 }
