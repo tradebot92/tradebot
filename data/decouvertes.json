@@ -12,66 +12,36 @@
       "premiere": "2026-12-22T15:42+01:00",
       "nom": "United States Antimony Corporat"
     },
-    "FLO": {
-      "premiere": "2026-12-22T15:42+01:00",
-      "nom": "Flowers Foods, Inc."
-    },
     "MYN": {
       "premiere": "2026-12-22T15:42+01:00",
       "nom": "Blackrock MuniYield New York Qu"
     },
-    "KOS": {
-      "premiere": "2026-12-22T21:37+01:00",
-      "nom": "Kosmos Energy Ltd."
+    "UWMC": {
+      "premiere": "2026-12-23T21:05+01:00",
+      "nom": "UWM Holdings Corporation"
     },
-    "API": {
-      "premiere": "2026-12-22T21:37+01:00",
-      "nom": "Agora, Inc."
+    "NWCL": {
+      "premiere": "2026-12-23T21:05+01:00",
+      "nom": "newcleo plc"
     },
-    "BAND": {
-      "premiere": "2026-12-22T21:37+01:00",
-      "nom": "Bandwidth Inc."
+    "LAC": {
+      "premiere": "2026-12-23T21:05+01:00",
+      "nom": "Lithium Americas Corp."
     },
-    "UAA": {
-      "premiere": "2026-12-23T01:51+01:00",
-      "nom": "Under Armour, Inc."
+    "FRMI": {
+      "premiere": "2026-12-23T21:05+01:00",
+      "nom": "Fermi Inc."
     },
-    "HEPS": {
-      "premiere": "2026-12-23T01:51+01:00",
-      "nom": "D-Market Electronic Services & "
+    "SDHC": {
+      "premiere": "2026-12-23T21:05+01:00",
+      "nom": "Smith Douglas Homes Corp."
+    },
+    "SA": {
+      "premiere": "2026-12-23T21:05+01:00",
+      "nom": "Seabridge Gold, Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "ABSI",
-      "date": "18/12/2026",
-      "nom": "Absci Corporation"
-    },
-    {
-      "symbole": "EXK",
-      "date": "18/12/2026",
-      "nom": "Endeavour Silver Corporation"
-    },
-    {
-      "symbole": "KYTX",
-      "date": "18/12/2026",
-      "nom": "Kyverna Therapeutics, Inc."
-    },
-    {
-      "symbole": "SPIR",
-      "date": "18/12/2026",
-      "nom": "Spire Global, Inc."
-    },
-    {
-      "symbole": "BBAI",
-      "date": "18/12/2026",
-      "nom": "BigBear.ai, Inc."
-    },
-    {
-      "symbole": "AMPX",
-      "date": "18/12/2026",
-      "nom": "Amprius Technologies, Inc."
-    },
     {
       "symbole": "TRVG",
       "date": "21/12/2026",
@@ -191,6 +161,36 @@
       "symbole": "DDL",
       "date": "23/12/2026",
       "nom": "Dingdong (Cayman) Limited"
+    },
+    {
+      "symbole": "FLO",
+      "date": "23/12/2026",
+      "nom": "Flowers Foods, Inc."
+    },
+    {
+      "symbole": "KOS",
+      "date": "23/12/2026",
+      "nom": "Kosmos Energy Ltd."
+    },
+    {
+      "symbole": "API",
+      "date": "23/12/2026",
+      "nom": "Agora, Inc."
+    },
+    {
+      "symbole": "BAND",
+      "date": "23/12/2026",
+      "nom": "Bandwidth Inc."
+    },
+    {
+      "symbole": "UAA",
+      "date": "23/12/2026",
+      "nom": "Under Armour, Inc."
+    },
+    {
+      "symbole": "HEPS",
+      "date": "23/12/2026",
+      "nom": "D-Market Electronic Services & "
     }
   ]
 }
