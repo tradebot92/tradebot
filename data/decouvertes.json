@@ -2,19 +2,11 @@
   "actuel": {
     "PCQ": {
       "premiere": "2026-11-09T09:11+01:00",
-      "nom": "PIMCO California Municipal Inco"
+      "nom": "PCQ"
     },
     "AXTI": {
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
-    },
-    "NWCL": {
-      "premiere": "2026-12-23T21:05+01:00",
-      "nom": "newcleo plc"
-    },
-    "SDHC": {
-      "premiere": "2026-12-23T21:05+01:00",
-      "nom": "Smith Douglas Homes Corp."
     },
     "GDS.PA": {
       "premiere": "2026-12-24T15:30+01:00",
@@ -24,54 +16,32 @@
       "premiere": "2026-12-24T15:30+01:00",
       "nom": "Blackrock MuniYield New York Qu"
     },
-    "LIFE": {
-      "premiere": "2026-12-24T15:30+01:00",
-      "nom": "Ethos Technologies Inc."
+    "XIFR": {
+      "premiere": "2026-12-24T21:09+01:00",
+      "nom": "XPLR Infrastructure, LP"
     },
-    "CEPU": {
-      "premiere": "2026-12-24T15:30+01:00",
-      "nom": "Central Puerto S.A."
+    "EVEX": {
+      "premiere": "2026-12-24T21:09+01:00",
+      "nom": "Eve Holding, Inc."
     },
-    "NLST": {
-      "premiere": "2026-12-24T15:30+01:00",
-      "nom": "Netlist, Inc."
+    "XTND": {
+      "premiere": "2026-12-24T21:09+01:00",
+      "nom": "Xtend AI Robotics, Inc."
     },
-    "INR": {
-      "premiere": "2026-12-24T15:30+01:00",
-      "nom": "Infinity Natural Resources, Inc"
+    "LYCA": {
+      "premiere": "2026-12-24T21:09+01:00",
+      "nom": "Lycia Therapeutics, Inc."
+    },
+    "ETRA": {
+      "premiere": "2026-12-24T21:09+01:00",
+      "nom": "Electra Therapeutics, Inc."
+    },
+    "IEP": {
+      "premiere": "2026-12-24T21:09+01:00",
+      "nom": "Icahn Enterprises L.P. - Deposi"
     }
   },
   "sorties": [
-    {
-      "symbole": "MLYS",
-      "date": "22/12/2026",
-      "nom": "Mineralys Therapeutics, Inc."
-    },
-    {
-      "symbole": "TROX",
-      "date": "22/12/2026",
-      "nom": "Tronox Holdings plc"
-    },
-    {
-      "symbole": "CARS",
-      "date": "22/12/2026",
-      "nom": "Cars.com Inc."
-    },
-    {
-      "symbole": "KNOP",
-      "date": "22/12/2026",
-      "nom": "KNOT Offshore Partners LP"
-    },
-    {
-      "symbole": "SANA",
-      "date": "22/12/2026",
-      "nom": "Sana Biotechnology, Inc."
-    },
-    {
-      "symbole": "NAVI",
-      "date": "22/12/2026",
-      "nom": "Navient Holdings, Inc."
-    },
     {
       "symbole": "LAC",
       "date": "22/12/2026",
@@ -191,6 +161,36 @@
       "symbole": "TMC",
       "date": "24/12/2026",
       "nom": "TMC the metals company Inc."
+    },
+    {
+      "symbole": "NWCL",
+      "date": "24/12/2026",
+      "nom": "newcleo plc"
+    },
+    {
+      "symbole": "SDHC",
+      "date": "24/12/2026",
+      "nom": "Smith Douglas Homes Corp."
+    },
+    {
+      "symbole": "LIFE",
+      "date": "24/12/2026",
+      "nom": "Ethos Technologies Inc."
+    },
+    {
+      "symbole": "CEPU",
+      "date": "24/12/2026",
+      "nom": "Central Puerto S.A."
+    },
+    {
+      "symbole": "NLST",
+      "date": "24/12/2026",
+      "nom": "Netlist, Inc."
+    },
+    {
+      "symbole": "INR",
+      "date": "24/12/2026",
+      "nom": "Infinity Natural Resources, Inc"
     }
   ]
 }
