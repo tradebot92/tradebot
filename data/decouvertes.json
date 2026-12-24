@@ -2,76 +2,46 @@
   "actuel": {
     "PCQ": {
       "premiere": "2026-11-09T09:11+01:00",
-      "nom": "PCQ"
+      "nom": "PIMCO California Municipal Inco"
     },
     "AXTI": {
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "UAMY": {
-      "premiere": "2026-12-22T15:42+01:00",
-      "nom": "United States Antimony Corporat"
-    },
-    "UWMC": {
-      "premiere": "2026-12-23T21:05+01:00",
-      "nom": "UWM Holdings Corporation"
-    },
     "NWCL": {
       "premiere": "2026-12-23T21:05+01:00",
       "nom": "newcleo plc"
-    },
-    "LAC": {
-      "premiere": "2026-12-23T21:05+01:00",
-      "nom": "Lithium Americas Corp."
-    },
-    "FRMI": {
-      "premiere": "2026-12-23T21:05+01:00",
-      "nom": "Fermi Inc."
     },
     "SDHC": {
       "premiere": "2026-12-23T21:05+01:00",
       "nom": "Smith Douglas Homes Corp."
     },
-    "IAM": {
-      "premiere": "2026-12-24T01:33+01:00",
-      "nom": "Iambic Therapeutics, Inc."
+    "GDS.PA": {
+      "premiere": "2026-12-24T15:30+01:00",
+      "nom": "RAMSAY GENERALE DE SANTE"
     },
-    "TMC": {
-      "premiere": "2026-12-24T01:33+01:00",
-      "nom": "TMC the metals company Inc."
+    "MYN": {
+      "premiere": "2026-12-24T15:30+01:00",
+      "nom": "Blackrock MuniYield New York Qu"
+    },
+    "LIFE": {
+      "premiere": "2026-12-24T15:30+01:00",
+      "nom": "Ethos Technologies Inc."
+    },
+    "CEPU": {
+      "premiere": "2026-12-24T15:30+01:00",
+      "nom": "Central Puerto S.A."
+    },
+    "NLST": {
+      "premiere": "2026-12-24T15:30+01:00",
+      "nom": "Netlist, Inc."
+    },
+    "INR": {
+      "premiere": "2026-12-24T15:30+01:00",
+      "nom": "Infinity Natural Resources, Inc"
     }
   },
   "sorties": [
-    {
-      "symbole": "NWCL",
-      "date": "21/12/2026",
-      "nom": "newcleo plc"
-    },
-    {
-      "symbole": "YSS",
-      "date": "21/12/2026",
-      "nom": "York Space Systems Inc."
-    },
-    {
-      "symbole": "SMR",
-      "date": "21/12/2026",
-      "nom": "NuScale Power Corporation"
-    },
-    {
-      "symbole": "HOS",
-      "date": "21/12/2026",
-      "nom": "Hornbeck Offshore Services, Inc"
-    },
-    {
-      "symbole": "FMC",
-      "date": "21/12/2026",
-      "nom": "FMC Corporation"
-    },
-    {
-      "symbole": "MYN",
-      "date": "22/12/2026",
-      "nom": "Blackrock MuniYield New York Qu"
-    },
     {
       "symbole": "MLYS",
       "date": "22/12/2026",
@@ -191,6 +161,36 @@
       "symbole": "SA",
       "date": "24/12/2026",
       "nom": "Seabridge Gold, Inc."
+    },
+    {
+      "symbole": "UAMY",
+      "date": "24/12/2026",
+      "nom": "United States Antimony Corporat"
+    },
+    {
+      "symbole": "UWMC",
+      "date": "24/12/2026",
+      "nom": "UWM Holdings Corporation"
+    },
+    {
+      "symbole": "LAC",
+      "date": "24/12/2026",
+      "nom": "Lithium Americas Corp."
+    },
+    {
+      "symbole": "FRMI",
+      "date": "24/12/2026",
+      "nom": "Fermi Inc."
+    },
+    {
+      "symbole": "IAM",
+      "date": "24/12/2026",
+      "nom": "Iambic Therapeutics, Inc."
+    },
+    {
+      "symbole": "TMC",
+      "date": "24/12/2026",
+      "nom": "TMC the metals company Inc."
     }
   ]
 }
