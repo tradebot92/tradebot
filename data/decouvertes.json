@@ -12,10 +12,6 @@
       "premiere": "2026-12-22T15:42+01:00",
       "nom": "United States Antimony Corporat"
     },
-    "MYN": {
-      "premiere": "2026-12-22T15:42+01:00",
-      "nom": "Blackrock MuniYield New York Qu"
-    },
     "UWMC": {
       "premiere": "2026-12-23T21:05+01:00",
       "nom": "UWM Holdings Corporation"
@@ -36,22 +32,16 @@
       "premiere": "2026-12-23T21:05+01:00",
       "nom": "Smith Douglas Homes Corp."
     },
-    "SA": {
-      "premiere": "2026-12-23T21:05+01:00",
-      "nom": "Seabridge Gold, Inc."
+    "IAM": {
+      "premiere": "2026-12-24T01:33+01:00",
+      "nom": "Iambic Therapeutics, Inc."
+    },
+    "TMC": {
+      "premiere": "2026-12-24T01:33+01:00",
+      "nom": "TMC the metals company Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "TRVG",
-      "date": "21/12/2026",
-      "nom": "trivago N.V."
-    },
-    {
-      "symbole": "LAES",
-      "date": "21/12/2026",
-      "nom": "SEALSQ Corp"
-    },
     {
       "symbole": "NWCL",
       "date": "21/12/2026",
@@ -191,6 +181,16 @@
       "symbole": "HEPS",
       "date": "23/12/2026",
       "nom": "D-Market Electronic Services & "
+    },
+    {
+      "symbole": "MYN",
+      "date": "24/12/2026",
+      "nom": "Blackrock MuniYield New York Qu"
+    },
+    {
+      "symbole": "SA",
+      "date": "24/12/2026",
+      "nom": "Seabridge Gold, Inc."
     }
   ]
 }
