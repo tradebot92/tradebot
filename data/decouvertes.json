@@ -8,75 +8,40 @@
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "GDS.PA": {
-      "premiere": "2026-12-24T15:30+01:00",
-      "nom": "RAMSAY GENERALE DE SANTE"
-    },
     "MYN": {
       "premiere": "2026-12-24T15:30+01:00",
       "nom": "Blackrock MuniYield New York Qu"
     },
-    "XIFR": {
-      "premiere": "2026-12-24T21:09+01:00",
-      "nom": "XPLR Infrastructure, LP"
+    "NLST": {
+      "premiere": "2026-12-28T18:22+01:00",
+      "nom": "Netlist, Inc."
     },
-    "EVEX": {
-      "premiere": "2026-12-24T21:09+01:00",
-      "nom": "Eve Holding, Inc."
+    "BALY": {
+      "premiere": "2026-12-28T18:22+01:00",
+      "nom": "Bally's Corporation"
     },
-    "XTND": {
-      "premiere": "2026-12-24T21:09+01:00",
-      "nom": "Xtend AI Robotics, Inc."
+    "UAMY": {
+      "premiere": "2026-12-28T18:22+01:00",
+      "nom": "United States Antimony Corporat"
     },
-    "LYCA": {
-      "premiere": "2026-12-24T21:09+01:00",
-      "nom": "Lycia Therapeutics, Inc."
+    "GCO": {
+      "premiere": "2026-12-28T18:22+01:00",
+      "nom": "Genesco Inc."
     },
-    "ETRA": {
-      "premiere": "2026-12-24T21:09+01:00",
-      "nom": "Electra Therapeutics, Inc."
+    "TRXB": {
+      "premiere": "2026-12-28T18:22+01:00",
+      "nom": "TRex Bio, Inc."
     },
-    "IEP": {
-      "premiere": "2026-12-24T21:09+01:00",
-      "nom": "Icahn Enterprises L.P. - Deposi"
+    "CEPU": {
+      "premiere": "2026-12-28T18:22+01:00",
+      "nom": "Central Puerto S.A."
+    },
+    "INR": {
+      "premiere": "2026-12-28T18:22+01:00",
+      "nom": "Infinity Natural Resources, Inc"
     }
   },
   "sorties": [
-    {
-      "symbole": "LAC",
-      "date": "22/12/2026",
-      "nom": "Lithium Americas Corp."
-    },
-    {
-      "symbole": "LAES",
-      "date": "22/12/2026",
-      "nom": "SEALSQ Corp"
-    },
-    {
-      "symbole": "CTEV",
-      "date": "22/12/2026",
-      "nom": "Claritev Corporation"
-    },
-    {
-      "symbole": "EIKN",
-      "date": "22/12/2026",
-      "nom": "Eikon Therapeutics, Inc."
-    },
-    {
-      "symbole": "PEPG",
-      "date": "22/12/2026",
-      "nom": "PepGen Inc."
-    },
-    {
-      "symbole": "CRD-B",
-      "date": "22/12/2026",
-      "nom": "Crawford & Company"
-    },
-    {
-      "symbole": "SLVM",
-      "date": "22/12/2026",
-      "nom": "Sylvamo Corporation"
-    },
     {
       "symbole": "XTND",
       "date": "22/12/2026",
@@ -191,6 +156,41 @@
       "symbole": "INR",
       "date": "24/12/2026",
       "nom": "Infinity Natural Resources, Inc"
+    },
+    {
+      "symbole": "GDS.PA",
+      "date": "28/12/2026",
+      "nom": "RAMSAY GENERALE DE SANTE"
+    },
+    {
+      "symbole": "XIFR",
+      "date": "28/12/2026",
+      "nom": "XPLR Infrastructure, LP"
+    },
+    {
+      "symbole": "EVEX",
+      "date": "28/12/2026",
+      "nom": "Eve Holding, Inc."
+    },
+    {
+      "symbole": "XTND",
+      "date": "28/12/2026",
+      "nom": "Xtend AI Robotics, Inc."
+    },
+    {
+      "symbole": "LYCA",
+      "date": "28/12/2026",
+      "nom": "Lycia Therapeutics, Inc."
+    },
+    {
+      "symbole": "ETRA",
+      "date": "28/12/2026",
+      "nom": "Electra Therapeutics, Inc."
+    },
+    {
+      "symbole": "IEP",
+      "date": "28/12/2026",
+      "nom": "Icahn Enterprises L.P. - Deposi"
     }
   ]
 }
