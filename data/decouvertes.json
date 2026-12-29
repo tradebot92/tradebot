@@ -2,81 +2,42 @@
   "actuel": {
     "PCQ": {
       "premiere": "2026-11-09T09:11+01:00",
-      "nom": "PCQ"
+      "nom": "PIMCO California Municipal Inco"
     },
     "AXTI": {
       "premiere": "2026-11-12T16:40+01:00",
       "nom": "AXT Inc"
     },
-    "NLST": {
-      "premiere": "2026-12-28T18:22+01:00",
-      "nom": "Netlist, Inc."
-    },
-    "UAMY": {
-      "premiere": "2026-12-28T18:22+01:00",
-      "nom": "United States Antimony Corporat"
-    },
-    "LZM": {
-      "premiere": "2026-12-29T02:12+01:00",
-      "nom": "Lifezone Metals Limited"
-    },
     "MYN": {
       "premiere": "2026-12-29T16:30+01:00",
       "nom": "Blackrock MuniYield New York Qu"
     },
-    "IAM": {
-      "premiere": "2026-12-29T16:30+01:00",
-      "nom": "Iambic Therapeutics, Inc."
+    "UWMC": {
+      "premiere": "2026-12-29T22:54+01:00",
+      "nom": "UWM Holdings Corporation"
     },
-    "CEPU": {
-      "premiere": "2026-12-29T16:30+01:00",
-      "nom": "Central Puerto S.A."
+    "ABUS": {
+      "premiere": "2026-12-29T22:54+01:00",
+      "nom": "Arbutus Biopharma Corporation"
     },
-    "INR": {
-      "premiere": "2026-12-29T16:30+01:00",
-      "nom": "Infinity Natural Resources, Inc"
+    "NGL": {
+      "premiere": "2026-12-29T22:54+01:00",
+      "nom": "NGL ENERGY PARTNERS LP"
     },
-    "AKTS": {
-      "premiere": "2026-12-29T16:30+01:00",
-      "nom": "Aktis Oncology, Inc."
+    "DGICB": {
+      "premiere": "2026-12-29T22:54+01:00",
+      "nom": "Donegal Group, Inc."
+    },
+    "KREF": {
+      "premiere": "2026-12-29T22:54+01:00",
+      "nom": "KKR Real Estate Finance Trust I"
+    },
+    "IEP": {
+      "premiere": "2026-12-29T22:54+01:00",
+      "nom": "Icahn Enterprises L.P. - Deposi"
     }
   },
   "sorties": [
-    {
-      "symbole": "MYN",
-      "date": "24/12/2026",
-      "nom": "Blackrock MuniYield New York Qu"
-    },
-    {
-      "symbole": "SA",
-      "date": "24/12/2026",
-      "nom": "Seabridge Gold, Inc."
-    },
-    {
-      "symbole": "UAMY",
-      "date": "24/12/2026",
-      "nom": "United States Antimony Corporat"
-    },
-    {
-      "symbole": "UWMC",
-      "date": "24/12/2026",
-      "nom": "UWM Holdings Corporation"
-    },
-    {
-      "symbole": "LAC",
-      "date": "24/12/2026",
-      "nom": "Lithium Americas Corp."
-    },
-    {
-      "symbole": "FRMI",
-      "date": "24/12/2026",
-      "nom": "Fermi Inc."
-    },
-    {
-      "symbole": "IAM",
-      "date": "24/12/2026",
-      "nom": "Iambic Therapeutics, Inc."
-    },
     {
       "symbole": "TMC",
       "date": "24/12/2026",
@@ -191,6 +152,41 @@
       "symbole": "QVCG",
       "date": "29/12/2026",
       "nom": "QVC Group, Inc."
+    },
+    {
+      "symbole": "NLST",
+      "date": "29/12/2026",
+      "nom": "Netlist, Inc."
+    },
+    {
+      "symbole": "UAMY",
+      "date": "29/12/2026",
+      "nom": "United States Antimony Corporat"
+    },
+    {
+      "symbole": "LZM",
+      "date": "29/12/2026",
+      "nom": "Lifezone Metals Limited"
+    },
+    {
+      "symbole": "IAM",
+      "date": "29/12/2026",
+      "nom": "Iambic Therapeutics, Inc."
+    },
+    {
+      "symbole": "CEPU",
+      "date": "29/12/2026",
+      "nom": "Central Puerto S.A."
+    },
+    {
+      "symbole": "INR",
+      "date": "29/12/2026",
+      "nom": "Infinity Natural Resources, Inc"
+    },
+    {
+      "symbole": "AKTS",
+      "date": "29/12/2026",
+      "nom": "Aktis Oncology, Inc."
     }
   ]
 }
