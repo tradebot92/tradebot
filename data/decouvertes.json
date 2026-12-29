@@ -12,61 +12,36 @@
       "premiere": "2026-12-28T18:22+01:00",
       "nom": "Netlist, Inc."
     },
-    "BALY": {
-      "premiere": "2026-12-28T18:22+01:00",
-      "nom": "Bally's Corporation"
-    },
     "UAMY": {
       "premiere": "2026-12-28T18:22+01:00",
       "nom": "United States Antimony Corporat"
-    },
-    "TRXB": {
-      "premiere": "2026-12-28T18:22+01:00",
-      "nom": "TRex Bio, Inc."
-    },
-    "TMC": {
-      "premiere": "2026-12-29T02:12+01:00",
-      "nom": "TMC the metals company Inc."
-    },
-    "UWMC": {
-      "premiere": "2026-12-29T02:12+01:00",
-      "nom": "UWM Holdings Corporation"
     },
     "LZM": {
       "premiere": "2026-12-29T02:12+01:00",
       "nom": "Lifezone Metals Limited"
     },
-    "QVCG": {
-      "premiere": "2026-12-29T02:12+01:00",
-      "nom": "QVC Group, Inc."
+    "MYN": {
+      "premiere": "2026-12-29T16:30+01:00",
+      "nom": "Blackrock MuniYield New York Qu"
+    },
+    "IAM": {
+      "premiere": "2026-12-29T16:30+01:00",
+      "nom": "Iambic Therapeutics, Inc."
+    },
+    "CEPU": {
+      "premiere": "2026-12-29T16:30+01:00",
+      "nom": "Central Puerto S.A."
+    },
+    "INR": {
+      "premiere": "2026-12-29T16:30+01:00",
+      "nom": "Infinity Natural Resources, Inc"
+    },
+    "AKTS": {
+      "premiere": "2026-12-29T16:30+01:00",
+      "nom": "Aktis Oncology, Inc."
     }
   },
   "sorties": [
-    {
-      "symbole": "KOS",
-      "date": "23/12/2026",
-      "nom": "Kosmos Energy Ltd."
-    },
-    {
-      "symbole": "API",
-      "date": "23/12/2026",
-      "nom": "Agora, Inc."
-    },
-    {
-      "symbole": "BAND",
-      "date": "23/12/2026",
-      "nom": "Bandwidth Inc."
-    },
-    {
-      "symbole": "UAA",
-      "date": "23/12/2026",
-      "nom": "Under Armour, Inc."
-    },
-    {
-      "symbole": "HEPS",
-      "date": "23/12/2026",
-      "nom": "D-Market Electronic Services & "
-    },
     {
       "symbole": "MYN",
       "date": "24/12/2026",
@@ -191,6 +166,31 @@
       "symbole": "INR",
       "date": "29/12/2026",
       "nom": "Infinity Natural Resources, Inc"
+    },
+    {
+      "symbole": "BALY",
+      "date": "29/12/2026",
+      "nom": "Bally's Corporation"
+    },
+    {
+      "symbole": "TRXB",
+      "date": "29/12/2026",
+      "nom": "TRex Bio, Inc."
+    },
+    {
+      "symbole": "TMC",
+      "date": "29/12/2026",
+      "nom": "TMC the metals company Inc."
+    },
+    {
+      "symbole": "UWMC",
+      "date": "29/12/2026",
+      "nom": "UWM Holdings Corporation"
+    },
+    {
+      "symbole": "QVCG",
+      "date": "29/12/2026",
+      "nom": "QVC Group, Inc."
     }
   ]
 }
