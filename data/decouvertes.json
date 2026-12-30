@@ -12,62 +12,36 @@
       "premiere": "2026-12-29T16:30+01:00",
       "nom": "Blackrock MuniYield New York Qu"
     },
-    "UWMC": {
-      "premiere": "2026-12-29T22:54+01:00",
-      "nom": "UWM Holdings Corporation"
+    "PBT": {
+      "premiere": "2026-12-30T15:47+01:00",
+      "nom": "PBT Land and Minerals, Inc."
     },
-    "ABUS": {
-      "premiere": "2026-12-29T22:54+01:00",
-      "nom": "Arbutus Biopharma Corporation"
+    "ALLT": {
+      "premiere": "2026-12-30T15:47+01:00",
+      "nom": "Allot Ltd."
     },
-    "NGL": {
-      "premiere": "2026-12-29T22:54+01:00",
-      "nom": "NGL ENERGY PARTNERS LP"
+    "CEPU": {
+      "premiere": "2026-12-30T15:47+01:00",
+      "nom": "Central Puerto S.A."
     },
-    "DGICB": {
-      "premiere": "2026-12-29T22:54+01:00",
-      "nom": "Donegal Group, Inc."
+    "NLST": {
+      "premiere": "2026-12-30T15:47+01:00",
+      "nom": "Netlist, Inc."
     },
-    "KREF": {
-      "premiere": "2026-12-29T22:54+01:00",
-      "nom": "KKR Real Estate Finance Trust I"
+    "INR": {
+      "premiere": "2026-12-30T15:47+01:00",
+      "nom": "Infinity Natural Resources, Inc"
     },
-    "IEP": {
-      "premiere": "2026-12-29T22:54+01:00",
-      "nom": "Icahn Enterprises L.P. - Deposi"
+    "AKTS": {
+      "premiere": "2026-12-30T15:47+01:00",
+      "nom": "Aktis Oncology, Inc."
+    },
+    "EROK": {
+      "premiere": "2026-12-30T15:47+01:00",
+      "nom": "EagleRock Land, LLC"
     }
   },
   "sorties": [
-    {
-      "symbole": "TMC",
-      "date": "24/12/2026",
-      "nom": "TMC the metals company Inc."
-    },
-    {
-      "symbole": "NWCL",
-      "date": "24/12/2026",
-      "nom": "newcleo plc"
-    },
-    {
-      "symbole": "SDHC",
-      "date": "24/12/2026",
-      "nom": "Smith Douglas Homes Corp."
-    },
-    {
-      "symbole": "LIFE",
-      "date": "24/12/2026",
-      "nom": "Ethos Technologies Inc."
-    },
-    {
-      "symbole": "CEPU",
-      "date": "24/12/2026",
-      "nom": "Central Puerto S.A."
-    },
-    {
-      "symbole": "NLST",
-      "date": "24/12/2026",
-      "nom": "Netlist, Inc."
-    },
     {
       "symbole": "INR",
       "date": "24/12/2026",
@@ -187,6 +161,36 @@
       "symbole": "AKTS",
       "date": "29/12/2026",
       "nom": "Aktis Oncology, Inc."
+    },
+    {
+      "symbole": "UWMC",
+      "date": "30/12/2026",
+      "nom": "UWM Holdings Corporation"
+    },
+    {
+      "symbole": "ABUS",
+      "date": "30/12/2026",
+      "nom": "Arbutus Biopharma Corporation"
+    },
+    {
+      "symbole": "NGL",
+      "date": "30/12/2026",
+      "nom": "NGL ENERGY PARTNERS LP"
+    },
+    {
+      "symbole": "DGICB",
+      "date": "30/12/2026",
+      "nom": "Donegal Group, Inc."
+    },
+    {
+      "symbole": "KREF",
+      "date": "30/12/2026",
+      "nom": "KKR Real Estate Finance Trust I"
+    },
+    {
+      "symbole": "IEP",
+      "date": "30/12/2026",
+      "nom": "Icahn Enterprises L.P. - Deposi"
     }
   ]
 }
