@@ -1,5 +1,46 @@
 {
-  "actuel": {},
+  "actuel": {
+    "UWMC": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "UWM Holdings Corporation"
+    },
+    "FOIL": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "Londian Wason New Energy Tech I"
+    },
+    "XXI": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "Twenty One Capital, Inc."
+    },
+    "NRP": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "Natural Resource Partners LP Li"
+    },
+    "GDS.PA": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "RAMSAY GENERALE DE SANTE"
+    },
+    "AZUL": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "Azul S.A."
+    },
+    "PCQ": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "PIMCO California Municipal Inco"
+    },
+    "AXTI": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "AXT Inc"
+    },
+    "MYN": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "Blackrock MuniYield New York Qu"
+    },
+    "LIFE": {
+      "premiere": "2026-12-31T22:11+01:00",
+      "nom": "Ethos Technologies Inc."
+    }
+  },
   "sorties": [
     {
       "symbole": "UWMC",
