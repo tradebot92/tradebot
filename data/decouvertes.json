@@ -12,10 +12,6 @@
       "premiere": "2026-12-31T22:11+01:00",
       "nom": "Twenty One Capital, Inc."
     },
-    "NRP": {
-      "premiere": "2026-12-31T22:11+01:00",
-      "nom": "Natural Resource Partners LP Li"
-    },
     "GDS.PA": {
       "premiere": "2026-12-31T22:11+01:00",
       "nom": "RAMSAY GENERALE DE SANTE"
@@ -36,22 +32,16 @@
       "premiere": "2026-12-31T22:11+01:00",
       "nom": "Blackrock MuniYield New York Qu"
     },
-    "LIFE": {
-      "premiere": "2026-12-31T22:11+01:00",
-      "nom": "Ethos Technologies Inc."
+    "FHB": {
+      "premiere": "2027-01-01T02:57+01:00",
+      "nom": "First Hawaiian, Inc."
+    },
+    "OLN": {
+      "premiere": "2027-01-01T02:57+01:00",
+      "nom": "Olin Corporation"
     }
   },
   "sorties": [
-    {
-      "symbole": "UWMC",
-      "date": "29/12/2026",
-      "nom": "UWM Holdings Corporation"
-    },
-    {
-      "symbole": "QVCG",
-      "date": "29/12/2026",
-      "nom": "QVC Group, Inc."
-    },
     {
       "symbole": "NLST",
       "date": "29/12/2026",
@@ -191,6 +181,16 @@
       "symbole": "LAC",
       "date": "31/12/2026",
       "nom": "Lithium Americas Corp."
+    },
+    {
+      "symbole": "NRP",
+      "date": "01/01/2027",
+      "nom": "Natural Resource Partners LP Li"
+    },
+    {
+      "symbole": "LIFE",
+      "date": "01/01/2027",
+      "nom": "Ethos Technologies Inc."
     }
   ]
 }
